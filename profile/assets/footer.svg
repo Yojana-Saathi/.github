@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110">
+  <defs>
+    <linearGradient id="ft-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060b18"/>
+      <stop offset="50%" stop-color="#0d1225"/>
+      <stop offset="100%" stop-color="#060b18"/>
+    </linearGradient>
+    <linearGradient id="ft-line" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="200" y2="0">
+      <stop offset="0%" stop-color="transparent"/>
+      <stop offset="50%" stop-color="#ff6b35"/>
+      <stop offset="100%" stop-color="transparent"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;700 0;0 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="ft-shimmer" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="0">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="45%" stop-color="#94a3b8"/>
+      <stop offset="50%" stop-color="#ffd700"/>
+      <stop offset="55%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-100 0;900 0" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="110" fill="url(#ft-bg)" rx="10"/>
+
+  <!-- Animated sweep line at top -->
+  <rect x="0" y="0" width="900" height="2" fill="url(#ft-line)" rx="1"/>
+
+  <!-- Main tagline with shimmer -->
+  <text x="450" y="38" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="url(#ft-shimmer)" letter-spacing="0.5">Built with ❤️ in India · Open Source · MIT License</text>
+
+  <!-- Credibility line -->
+  <text x="450" y="62" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#64748b">Built for BharatCares × AICTE × IBM SkillsBuild AI Automation Internship 2026</text>
+
+  <!-- Small decorative dots -->
+  <circle cx="320" cy="80" r="1.5" fill="#ff6b35" opacity="0.4">
+    <animate attributeName="opacity" values="0.2;0.6;0.2" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="450" cy="80" r="1.5" fill="#ffd700" opacity="0.4">
+    <animate attributeName="opacity" values="0.2;0.6;0.2" dur="3s" begin="1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="580" cy="80" r="1.5" fill="#66bb6a" opacity="0.4">
+    <animate attributeName="opacity" values="0.2;0.6;0.2" dur="3s" begin="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Copyright -->
+  <text x="450" y="98" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="10" fill="#334155" letter-spacing="0.5">© 2025–2026 Yojana Saathi · Maintained by Prem Rajesh Sargara &amp; Dvij Joshi</text>
+</svg>

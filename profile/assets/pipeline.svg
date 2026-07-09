@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170">
+  <defs>
+    <linearGradient id="pl-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060b18"/>
+      <stop offset="100%" stop-color="#0d1225"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .pl-box { fill: #0d1117; stroke-width: 1.5; }
+    .pl-step { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 10px; font-weight: 700; }
+    .pl-name { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #e2e8f0; text-anchor: middle; }
+    .pl-desc { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 9px; fill: #94a3b8; text-anchor: middle; }
+    .pl-note { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 9px; fill: #475569; text-anchor: middle; letter-spacing: 0.5px; }
+
+    @keyframes glowBox1 { 0%, 18%, 100% { stroke-opacity: 0.3; } 2%, 16% { stroke-opacity: 1; } }
+    @keyframes glowBox2 { 0%, 20%, 38%, 100% { stroke-opacity: 0.3; } 22%, 36% { stroke-opacity: 1; } }
+    @keyframes glowBox3 { 0%, 40%, 58%, 100% { stroke-opacity: 0.3; } 42%, 56% { stroke-opacity: 1; } }
+    @keyframes glowBox4 { 0%, 60%, 78%, 100% { stroke-opacity: 0.3; } 62%, 76% { stroke-opacity: 1; } }
+    @keyframes glowBox5 { 0%, 80%, 98%, 100% { stroke-opacity: 0.3; } 82%, 96% { stroke-opacity: 1; } }
+
+    .pl-b1 { animation: glowBox1 8s ease-in-out infinite; }
+    .pl-b2 { animation: glowBox2 8s ease-in-out infinite; }
+    .pl-b3 { animation: glowBox3 8s ease-in-out infinite; }
+    .pl-b4 { animation: glowBox4 8s ease-in-out infinite; }
+    .pl-b5 { animation: glowBox5 8s ease-in-out infinite; }
+  </style>
+
+  <!-- Background -->
+  <rect width="900" height="170" fill="url(#pl-bg)" rx="10"/>
+
+  <!-- Section title -->
+  <text x="450" y="28" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#64748b" letter-spacing="4" font-weight="600">THE DETERMINISTIC PIPELINE</text>
+
+  <!-- ═══ BOX 1: INTAKE ═══ -->
+  <rect x="75" y="48" width="130" height="90" rx="8" class="pl-box pl-b1" stroke="#4fc3f7"/>
+  <rect x="75" y="48" width="130" height="3" rx="8" fill="#4fc3f7" fill-opacity="0.8"/>
+  <text x="87" y="66" class="pl-step" fill="#4fc3f7">01</text>
+  <text x="140" y="84" class="pl-name">INTAKE</text>
+  <text x="140" y="102" class="pl-desc">Validates &amp; normalizes</text>
+  <text x="140" y="115" class="pl-desc">citizen profile data</text>
+
+  <!-- Flow dots 1 → 2 -->
+  <line x1="205" y1="93" x2="230" y2="93" stroke="#4fc3f7" stroke-width="1" stroke-dasharray="3,3" opacity="0.2"/>
+  <circle r="3" fill="#4fc3f7" opacity="0">
+    <animate attributeName="cx" values="207;228" dur="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="93;93" dur="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2" fill="#4fc3f7" opacity="0">
+    <animate attributeName="cx" values="207;228" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="93;93" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.5;0" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- ═══ BOX 2: ELIGIBILITY ═══ -->
+  <rect x="230" y="48" width="130" height="90" rx="8" class="pl-box pl-b2" stroke="#66bb6a"/>
+  <rect x="230" y="48" width="130" height="3" rx="8" fill="#66bb6a" fill-opacity="0.8"/>
+  <text x="242" y="66" class="pl-step" fill="#66bb6a">02</text>
+  <text x="295" y="84" class="pl-name">ELIGIBILITY</text>
+  <text x="295" y="102" class="pl-desc">Pure rule engine with</text>
+  <text x="295" y="115" class="pl-desc">0–1 confidence scoring</text>
+
+  <!-- Flow dots 2 → 3 -->
+  <line x1="360" y1="93" x2="385" y2="93" stroke="#66bb6a" stroke-width="1" stroke-dasharray="3,3" opacity="0.2"/>
+  <circle r="3" fill="#66bb6a" opacity="0">
+    <animate attributeName="cx" values="362;383" dur="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="93;93" dur="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2" fill="#66bb6a" opacity="0">
+    <animate attributeName="cx" values="362;383" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="93;93" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.5;0" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- ═══ BOX 3: RANKING ═══ -->
+  <rect x="385" y="48" width="130" height="90" rx="8" class="pl-box pl-b3" stroke="#ab47bc"/>
+  <rect x="385" y="48" width="130" height="3" rx="8" fill="#ab47bc" fill-opacity="0.8"/>
+  <text x="397" y="66" class="pl-step" fill="#ab47bc">03</text>
+  <text x="450" y="84" class="pl-name">RANKING</text>
+  <text x="450" y="102" class="pl-desc">Orders by benefit value</text>
+  <text x="450" y="115" class="pl-desc">× match confidence</text>
+
+  <!-- Flow dots 3 → 4 -->
+  <line x1="515" y1="93" x2="540" y2="93" stroke="#ab47bc" stroke-width="1" stroke-dasharray="3,3" opacity="0.2"/>
+  <circle r="3" fill="#ab47bc" opacity="0">
+    <animate attributeName="cx" values="517;538" dur="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="93;93" dur="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2" fill="#ab47bc" opacity="0">
+    <animate attributeName="cx" values="517;538" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="93;93" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.5;0" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- ═══ BOX 4: DOCGAP ═══ -->
+  <rect x="540" y="48" width="130" height="90" rx="8" class="pl-box pl-b4" stroke="#ff7043"/>
+  <rect x="540" y="48" width="130" height="3" rx="8" fill="#ff7043" fill-opacity="0.8"/>
+  <text x="552" y="66" class="pl-step" fill="#ff7043">04</text>
+  <text x="605" y="84" class="pl-name">DOCGAP</text>
+  <text x="605" y="102" class="pl-desc">Identifies missing</text>
+  <text x="605" y="115" class="pl-desc">required documents</text>
+
+  <!-- Flow dots 4 → 5 -->
+  <line x1="670" y1="93" x2="695" y2="93" stroke="#ff7043" stroke-width="1" stroke-dasharray="3,3" opacity="0.2"/>
+  <circle r="3" fill="#ff7043" opacity="0">
+    <animate attributeName="cx" values="672;693" dur="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="93;93" dur="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2" fill="#ff7043" opacity="0">
+    <animate attributeName="cx" values="672;693" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="93;93" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.5;0" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- ═══ BOX 5: DRAFTER ═══ -->
+  <rect x="695" y="48" width="130" height="90" rx="8" class="pl-box pl-b5" stroke="#ffd54f"/>
+  <rect x="695" y="48" width="130" height="3" rx="8" fill="#ffd54f" fill-opacity="0.8"/>
+  <text x="707" y="66" class="pl-step" fill="#ffd54f">05</text>
+  <text x="760" y="84" class="pl-name">DRAFTER</text>
+  <text x="760" y="102" class="pl-desc">Pre-fills application</text>
+  <text x="760" y="115" class="pl-desc">draft for each scheme</text>
+
+  <!-- Bottom note -->
+  <text x="450" y="160" class="pl-note">The LLM never decides eligibility — legal entitlements flow through auditable, deterministic rules only.</text>
+</svg>
