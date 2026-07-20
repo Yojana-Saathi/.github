@@ -55,7 +55,7 @@
 
 <!-- ─── Navigation ─── -->
 
-[**🌐 Live Demo**](https://yojanasaathi.org)&ensp;·&ensp;[**📖 Wiki**](https://github.com/Yojana-Saathi/Yojana-Saathi/wiki)&ensp;·&ensp;[**💬 Discussions**](https://github.com/Yojana-Saathi/Yojana-Saathi/discussions)&ensp;·&ensp;[**🤝 Contribute**](https://github.com/Yojana-Saathi/Yojana-Saathi/blob/main/CONTRIBUTING.md)&ensp;·&ensp;[**🐛 Report Bug**](https://github.com/Yojana-Saathi/Yojana-Saathi/issues/new)
+[**🌐 Live Demo**](https://yojana-saathi-seven.vercel.app/)&ensp;·&ensp;[**📖 Wiki**](https://github.com/Yojana-Saathi/Yojana-Saathi/wiki)&ensp;·&ensp;[**💬 Discussions**](https://github.com/Yojana-Saathi/Yojana-Saathi/discussions)&ensp;·&ensp;[**🤝 Contribute**](https://github.com/Yojana-Saathi/Yojana-Saathi/blob/main/CONTRIBUTING.md)&ensp;·&ensp;[**🐛 Report Bug**](https://github.com/Yojana-Saathi/Yojana-Saathi/issues/new)
 
 </div>
 
