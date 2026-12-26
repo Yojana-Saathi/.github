@@ -214,53 +214,6 @@ Every eligibility decision flows through a **deterministic, fully auditable pipe
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                            THE TEAM                                -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-## 👥 The Team
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="320">
-
-<a href="https://github.com/PREMRAJESH">
-  <img src="https://github.com/PREMRAJESH.png" width="130" style="border-radius:50%;" alt="Prem Rajesh Sargara"/>
-  <br/>
-  <b>Prem Rajesh Sargara</b>
-</a>
-<br/>
-<sub>Founder · Backend & Architecture</sub>
-<br/>
-<sub>Agent pipeline · API orchestration · CI/CD · Deployment</sub>
-<br/><br/>
-<a href="https://github.com/PREMRAJESH"><img src="https://img.shields.io/badge/GitHub-PREMRAJESH-0a1628?style=flat-square&logo=github" alt="GitHub"/></a>
-
-</td>
-<td align="center" width="320">
-
-<a href="https://github.com/Dvij-Joshi">
-  <img src="https://github.com/Dvij-Joshi.png" width="130" style="border-radius:50%;" alt="Dvij Joshi"/>
-  <br/>
-  <b>Dvij Joshi</b>
-</a>
-<br/>
-<sub>Co-Founder · Frontend & Product</sub>
-<br/>
-<sub>UI/UX · Auth · Dashboard · Document vault · Chat</sub>
-<br/><br/>
-<a href="https://github.com/Dvij-Joshi"><img src="https://img.shields.io/badge/GitHub-Dvij--Joshi-0a1628?style=flat-square&logo=github" alt="GitHub"/></a>
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
 <!--                         GET INVOLVED                               -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
